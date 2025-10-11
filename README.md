@@ -4,6 +4,7 @@
 
 ## 📁 Структура репозитория
 SolarPotentialAssessment/
+│
 ├── Data/ # Основная папка с данными
 │ ├── data/ # Исходные данные deeproof
 │ │ ├── train/ # Обучающая выборка
@@ -12,13 +13,15 @@ SolarPotentialAssessment/
 │ │ │ └── via_region_data.json # Аннотации изображений
 │ │ ├── test/ # Тестовая выборка
 │ │ │ └── via_region_data.json # Аннотации изображений
-│ │ └── sunroof_cities.csv
+│ │ └── sunroof_cities.csv # Данные по городам
+│ │
 │ ├── osm_utils.py # Сбор геоданных зданий
 │ ├── irridiance_data.py # Сбор данных солнечной радиации
 │ ├── data_processing.py # Аугментация и подготовка данных
 │ ├── coco_annotation.py # Конвертация в COCO формат
 │ ├── dataset.py # Управление структурой данных
 │ └── utils.py # Вспомогательные функции
+│
 └── README.md # Этот файл
 
 
