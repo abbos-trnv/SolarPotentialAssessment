@@ -18,4 +18,4 @@
 - **coco_annotation.py** - конвертация в COCO формат
 - **dataset.py** - управление структурой данных
 - **utils.py** - вспомогательные функции
-
+- **building_height_analysis.ipynb** - анализ высот зданий из Global Building Atlas
